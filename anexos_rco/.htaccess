@@ -1,0 +1,18 @@
+# Proteger pasta de anexos RCO
+# Permitir apenas acesso direto aos arquivos via PHP
+
+# Bloquear acesso direto via navegador
+<Files "*">
+    Order Deny,Allow
+    Deny from all
+</Files>
+
+# Permitir apenas arquivos específicos se necessário
+<FilesMatch "\.(pdf|zip)$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>
+
+# Configurações de segurança
+Options -Indexes
+Options -ExecCGI

@@ -1,0 +1,431 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html lang="pt-br" >
+<head>
+<meta http-equiv="Pragma" content="no-cache" />
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<style type="text/css">
+p.Citacao {font-size:10pt;font-family:Calibri;word-wrap:normal;margin:4pt 0 4pt 160px;text-align:justify;} p.Item {text-transform:uppercase;font-weight:bold;background-color:#e6e6e6;font-size:12pt;font-family:Calibri;text-align:justify;word-wrap:normal;text-indent:0;margin:6pt;} p.Item Novo {text-transform:uppercase;font-weight:bold;background-color:#e6e6e6;font-size:12pt;font-family:Calibri;text-align:justify;word-wrap:normal;text-indent:0;margin:6pt;} p.Item Novo1 {text-transform:uppercase;font-weight:bold;background-color:#e6e6e6;font-size:12pt;font-family:Calibri;text-align:justify;word-wrap:normal;text-indent:0;margin:6pt;} p.Item_Alínea {font-size:12pt;font-family:Calibri;text-indent:0mm;text-align:justify;word-wrap:normal;margin:6pt 6pt 6pt 120px;} p.Item_Alinea_Letra {font-size:12pt;font-family:Calibri;text-indent:0mm;text-align:justify;word-wrap:normal;margin:6pt 6pt 6pt 120px;counter-increment:letra_minuscula;} p.Item_Alinea_Letra:before {content:counter(letra_minuscula, lower-latin) ") ";display:inline-block;width:5mm;font-weight:normal;} p.Item_Inciso_Romano {font-size:0pt;font-family:Calibri;text-align:justify;word-wrap:normal;text-indent:0mm;margin:6pt 6pt 6pt 120px;counter-increment:romano_maiusculo;counter-reset:letra_minuscula;} p.Item_Inciso_Romano:before {content:counter(romano_maiusculo, upper-roman) " - ";display:inline-block;width:15mm;font-weight:normal;} p.Item_Inciso_Romano2 {font-size:12pt;font-family:Calibri;text-align:justify;word-wrap:normal;text-indent:0mm;margin:6pt 6pt 6pt 120px;counter-increment:romano_maiusculo;counter-reset:letra_minuscula;} p.Item_Inciso_Romano3 {text-transform:uppercase;font-weight:bold;background-color:#e6e6e6;font-family:Calibri;text-align:justify;word-wrap:normal;text-indent:0mm;margin:6pt 6pt 6pt 120px;counter-increment:romano_maiusculo;counter-reset:letra_minuscula;} p.Item_Nivel1 {text-transform:uppercase;font-weight:bold;background-color:#e6e6e6;font-size:12pt;font-family:Calibri;text-align:justify;word-wrap:normal;text-indent:0;margin:6pt;counter-increment:item-n1;counter-reset:item-n2 item-n3 item-n4 item-n5 romano_maiusculo letra_minuscula;} p.Item_Nivel1:before {content:counter(item-n1) ".";display:inline-block;width:25mm;font-weight:normal;} p.Item_Nivel1_Simples {font-size:12pt;font-family:Calibri;text-indent:0mm;text-align:justify;word-wrap:normal;margin:6pt;counter-increment:item-n1;counter-reset:item-n2 romano_maiusculo letra_minuscula;} p.Item_Nivel2 {font-size:12pt;font-family:Calibri;text-indent:0mm;text-align:justify;word-wrap:normal;margin:6pt;counter-increment:item-n2;counter-reset:item-n3 item-n4 item-n5 romano_maiusculo letra_minuscula;} p.Item_Nivel2:before {content:counter(item-n1) "." counter(item-n2) ".";display:inline-block;width:25mm;font-weight:normal;} p.Item_Nivel3 {font-size:12pt;font-family:Calibri;text-indent:0mm;text-align:justify;word-wrap:normal;margin:6pt;counter-increment:item-n3;counter-reset:item-n4 item-n5 romano_maiusculo letra_minuscula;} p.Item_Nivel3:before {content:counter(item-n1) "." counter(item-n2) "." counter(item-n3) ".";display:inline-block;width:25mm;font-weight:normal;} p.Item_Nivel4 {font-size:12pt;font-family:Calibri;text-indent:0mm;text-align:justify;word-wrap:normal;margin:6pt;counter-increment:item-n4;counter-reset:item-n5 romano_maiusculo letra_minuscula;} p.Item_Nivel4:before {content:counter(item-n1) "." counter(item-n2) "." counter(item-n3) "." counter(item-n4) ".";display:inline-block;width:25mm;font-weight:normal;} p.Item_Nivel5 {font-size:12pt;font-family:Calibri;text-indent:0mm;text-align:justify;word-wrap:normal;margin:6pt;counter-increment:item-n5;counter-reset:romano_maiusculo letra_minuscula;} p.Item_Nivel5:before {content:counter(item-n1) "." counter(item-n2) "." counter(item-n3) "." counter(item-n4) "." counter(item-n5) ".";display:inline-block;width:25mm;font-weight:normal;} p.Item_NivelTSD {font-weight:bold;background-color:#e6e6e6;font-size:12pt;font-family:Calibri;text-align:justify;word-wrap:normal;text-indent:25mm;margin:6pt;} p.Paragrafo_Numerado {font-size:12pt;font-family:Calibri;text-align:justify;word-wrap:normal;text-indent:0mm;margin:6pt;counter-increment:paragrafo-n1;counter-reset:paragrafo-n2 paragrafo-n3 paragrafo-n4 romano_maiusculo letra_minuscula;} p.Paragrafo_Numerado:before {content:counter(paragrafo-n1) ".";display:inline-block;width:5mm;font-weight:normal;} p.Paragrafo_Numerado_Nivel1 {font-size:12pt;font-family:Calibri;text-align:justify;word-wrap:normal;text-indent:0mm;margin:6pt;counter-increment:paragrafo-n1;counter-reset:paragrafo-n2 paragrafo-n3 paragrafo-n4 romano_maiusculo letra_minuscula;} p.Paragrafo_Numerado_Nivel1:before {content:counter(paragrafo-n1) ".";display:inline-block;width:25mm;font-weight:normal;} p.Paragrafo_Numerado_Nivel2 {font-size:12pt;font-family:Calibri;text-indent:0mm;text-align:justify;word-wrap:normal;margin:6pt;counter-increment:paragrafo-n2;counter-reset:paragrafo-n3 romano_maiusculo letra_minuscula;} p.Paragrafo_Numerado_Nivel2:before {content:counter(paragrafo-n1) "." counter(paragrafo-n2) ".";display:inline-block;width:25mm;font-weight:normal;} p.Paragrafo_Numerado_Nivel3 {font-size:12pt;font-family:Calibri;text-indent:0mm;text-align:justify;word-wrap:normal;margin:6pt;counter-increment:paragrafo-n3;counter-reset:romano_maiusculo letra_minuscula;} p.Paragrafo_Numerado_Nivel3:before {content:counter(paragrafo-n1) "." counter(paragrafo-n2) "." counter(paragrafo-n3) ".";display:inline-block;width:25mm;font-weight:normal;} p.Tabela_Texto_8 {font-size:8pt;font-family:Calibri;text-align:left;word-wrap:normal;margin:0 3pt 0 3pt;} p.Tabela_Texto_8_Centralizado {font-size:8pt;font-family:Calibri;text-align:center;word-wrap:normal;margin:3pt;} p.Tabela_Texto_8_Justificado {font-size:8pt;font-family:Calibri;text-align:justify;word-wrap:normal;margin:3pt;} p.Tabela_Texto_Alinhado_Direita {font-size:11pt;font-family:Calibri;text-align:right;word-wrap:normal;margin:0 3pt 0 3pt;} p.Tabela_Texto_Alinhado_DireitaTSD {font-size:11pt;font-family:Calibri;text-align:right;word-wrap:normal;margin:0 3pt 0 3pt;} p.Tabela_Texto_Alinhado_Esquerda {font-size:11pt;font-family:Calibri;text-align:left;word-wrap:normal;margin:0 3pt 0 3pt;} p.Tabela_Texto_Centralizado {font-size:11pt;font-family:Calibri;text-align:center;word-wrap:normal;margin:0 3pt 0;} p.Tachado {font-size:11pt;font-family:Calibri;text-indent:1.18in;text-align:justify;word-wrap:normal;text-decoration:line-through;} p.Teste {font-size:12pt;font-family:Calibri;text-indent:10mm;text-align:justify;word-wrap:normal;margin:6pt;counter-increment:paragrafo-n1;counter-reset:paragrafo-n2 paragrafo-n3 romano_maiusculo letra_minuscula;} p.Texto Justificado {font-size:12pt;font-family:Calibri;text-align:justify;word-wrap:normal;text-indent:0;margin:6pt;} p.Texto_Alinhado_Direita {font-size:12pt;font-family:Calibri;text-align:right;word-wrap:normal;margin:6pt;} p.Texto_Alinhado_Esquerda {font-size:12pt;font-family:Calibri;text-align:left;word-wrap:normal;margin:6pt;} p.Texto_Alinhado_Esquerda_Espacamento_Simples {font-size:12pt;font-family:Calibri;text-align:left;word-wrap:normal;margin:0;} p.Texto_Alinhado_Esquerda_Espacamento_Simples_Maiusc {font-size:12pt;font-family:Calibri;text-align:left;text-transform:uppercase;word-wrap:normal;margin:0;} p.Texto_Centralizado {font-size:12pt;font-family:Calibri;text-align:center;word-wrap:normal;margin:6pt;} p.Texto_Centralizado_Espaçamento_Simples {font-size:12pt;font-family:Calibri;text-align:center;word-wrap:normal;margin:0;} p.Texto_Centralizado_Maiusculas {font-size:13pt;font-family:Calibri;text-align:center;text-transform:uppercase;word-wrap:normal;} p.Texto_Centralizado_Maiusculas_Negrito {font-weight:bold;font-size:13pt;font-family:Calibri;text-align:center;text-transform:uppercase;word-wrap:normal;} p.Texto_Espaco_Duplo_Recuo_Primeira_Linha {letter-spacing:0.2em;font-weight:bold;font-size:12pt;font-family:Calibri;text-indent:25mm;text-align:justify;word-wrap:normal;margin:6pt;} p.Texto_Fundo_Cinza_Maiusculas_Negrito {text-transform:uppercase;font-weight:bold;background-color:#e6e6e6;font-size:12pt;font-family:Calibri;text-align:justify;word-wrap:normal;text-indent:0;margin:6pt;} p.Texto_Fundo_Cinza_Negrito {font-weight:bold;background-color:#e6e6e6;font-size:12pt;font-family:Calibri;text-align:justify;word-wrap:normal;text-indent:0;margin:6pt;} p.Texto_Justificado {font-size:12pt;font-family:Calibri;text-align:justify;word-wrap:normal;text-indent:0;margin:6pt;} p.Texto_Justificado_Maiusculas {font-size:12pt;font-family:Calibri;text-align:justify;word-wrap:normal;text-indent:0;margin:6pt;text-transform:uppercase;} p.Texto_Justificado_Recuo_1ª Linha_Esp Simples {font-size:12pt;font-family:Calibri;text-indent:25mm;text-align:justify;word-wrap:normal;margin:0pt;} p.Texto_Justificado_Recuo_1ªLinha_Parágrafo {font-size:12pt;font-family:Calibri;text-indent:25mm;text-align:justify;word-wrap:normal;margin:6pt;} p.Texto_Justificado_Recuo_1ªLinha_Parágrafo_Esp Simp {font-size:12pt;font-family:Calibri;text-align:justify;word-wrap:normal;margin:0;} p.Texto_Justificado_Recuo_Parágrafo_Maiuscula {font-size:12pt;font-family:Calibri;text-align:justify;word-wrap:normal;text-indent:15mm;margin:6pt;text-transform:uppercase;} p.Texto_Justificado_Recuo_Primeira_Linha {font-size:12pt;font-family:Calibri;text-align:justify;word-wrap:normal;margin:6pt;text-indent:15mm;} p.Texto_justificado_teste {font-size:12pt;font-family:Calibri;text-align:justify;word-wrap:normal;text-indent:12;margin:6pt;margin-top:12pt;} p.Texto_Mono_Espacado {font-size:8pt;font-family:Calibri;text-align:left;white-space:pre;word-wrap:normal;margin:2pt;} 
+</style><title>SEI/MEC - 3896101 - Ofício-Circular</title>
+</head>
+<body>
+<div>
+<p class="Texto_Centralizado_Espa&ccedil;amento_Simples" style="margin-left: 40px;"><img alt="Timbre" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFcAAABWCAIAAAA19p2eAAAABnRSTlMA/wD/AP83WBt9AAAACXBIWXMAAC4jAAAuIwF4pT92AAAgAElEQVR4nO18Z5gVVdburlx1cg7dp3Nuco6iSFIQFIw4ihnToGNGHXMcZ8QwjoOOYcSIIEgQFFCC5NB003TuPp27T86Vw74/dBS1Acfhm/s9z73r36mnaq93vWftvddea1UhEELw/7yg/7cB/K+Q/zYLzUdXJ2KBU9zQ07qnv7P6v4bnO/mvspBMJmDXA721r9RVbQHg5zNRUZSaQ5u55j8k299m2cx/E9h/jwVB4A9vWITqy0nYkz5+bU3VXkkSAQCKogAAouHuo7v+zrCrEdEfiBNt+x78rwEDZ5wFWZZPstzC5uN7DdrBjJILhTabwxdp/7xlz33t/qYDW26KRsMtX05R+Y5YhrEZ0oqsMlisrnrHgCpURTmzmMEZZ6Gt6s2ja8+pr94a7G088Xp7Sy3at9TqGRZNAiD4ESoHaAoJe+t2LsyzfnR4xzJZCJv1YobVJAWxGqRQxis03qxp6k8GadxetX9L/drCvp7WMwsbP7PDxVhrhXnfUf83avv6FuLSrNwyjR5sMur6W9ZQ6U6RHI9A3kjFenkTgEoy2ppn7zn+qNVx95cqZ8JhFABjWs420h1xttzpHPrNqjsnzf1TLBqMt77el8zxKi9jhrP1OiTD8mcW9plkIRGPIYGXe60XZFHfaMAjSSrf9iQwjDsWN3upXYRrbGcMuC28JOOJjIbhIk21Zj5nCjsJrrUtZigyckEA6X5uGBKpcedkR/ji7pbPWnaGEnKFTf7Uazovw19QgLzbotxKHb8XlH11BpGfyRkRDrSZrI6oUGDDj/Wygz30IQQ39qd9XkPj6oPca99GjTpRzrSKaBGAKpA7FA5h9jAHcch9ZHB42C/3YSqc1sGeZ7L5EPbo/mPyoMFPNbRbult2Cbp5cnQrjqbTco6ZaNWYUZFQ3xlEfiZZkHtejimjLOr6HvnCbP0RkYuGlcmEVL1oXdeLffQXAb6xtfbjXXEJLQZQdpr2sJ/pqkx4y21AF0dBddBuTY9haB2JH2gtY9mM1UKVYKQ794JCRzMvAIk5Jwtb2y3MQsQOBumK9Ww7g8jPGAupZDyqjLLLH0j02WnBbEKORaQRmtB6y5etdV4rHpdCELlrfzpslYMxDFeblChqqaFeHWtzFyvSbEFeZSjObVnf9OJHWzc8d+xIKzfGqa2+buPbH3z+ot4x6vDxdFNrNMCWv7+nNQzPJ8QDDR1qR1fHmQL/W9aFQE+dIrEcx+v1epZNG42WdCqWTkVs4jscPeP9XfWoGrhi4lyPoeXpTalOu5Hs5aUcPUQBl6Mbjnk1Tc1yNEVfNdfaiJoyIwAw/5ZUz5curEoT9LFnb3i25tD+x3asn15YNMFWXYOSX+wvXmSviJUPWr9n08eGw7bDHy+YfOOxg4+8WDvxg0VPCIka0jxETtbgpuFK8qi3ZK7BaPp3LfotvpDo2UK1TY107UpVL4j2HkhWXRDrr6LDT6SRMa+tP/oOy/dLOgjlZKR+a0rG47JqwoluVjPgpS1hn90G5BaxE7f5ib+Os0EEAABcPkW7iAcbdMNLAwfrjhUOGWGLoR929i5LZ2+KWXIsrXsdzl2NDUPc3wANLpecG7Z+BJSxB9DeLesfUPtfD9f9he35KF7/R2P4Vp7nfoNFv4UFlRrWwc0twl+IEtea2Dej5PUm/r00Pn1TTe0qUgMqFBTfc7sbL/3KK1kIRINA0bjxDroh1cHon93brTN0sh8btjipxiLDv4aEBTelAYKgO3Ejte744aU3T5vzxoSb1K4U76Je7YP+6qX7ej6wZY11BjksJv4V6N7obMIS0p/rWptDhRRsl1RdFvVNm7pU07T/EguYWEtjET87t4h4NYZfZhLXxuBZSqb+ZQ6DBApJdBse2p7BJEEiIqJGIHhCITpZ2aefiKEPjk7pulFrAH9tvPU7R/hO7G4ZuZQjv9blGQ4ihN1rUjKJxMJCba6EdeLaC4pvT5+AKgGflVBMBFBgzKlTdVgvpXuq5lha9vqYbW3ynVZhOYoiJwd+RlmA9GAWFhuwTn/mgkLyrRgyQw+r1zeaVF6lWzMAAkgggECxjAJUCEnMjmlnG8FzHurusY7CgozwiX6dl/bn6382bPH1aYmG0kamJN9/vH1zWthb6nDq+MSQaEYLC93jnJ/UyAruVqwkQACAQDUSKoM1cRBJbW8Tb7aI7yf1d6iqOiDmM88CItZb0KoUMsGANralzyugPkqqQ7vFY3hCFgsMGK8SYQnlFLbSJObqfIT4yjjn3UNzS7LdohxAjiSMSezv422/PGyYbQp+ZcZ4gNbLYVU/4fIZDxzsEwYZLTcNtb841HJdb/zTZNrPBvC0AlAEyyiAQAGEEEebEjMtyvokvcjCvoRhv8Wi38QCU5kA51jVdWl8JirVP7QxVwp/FVVKsYwCECjbSXaoGRE1PKNgvLrIaLYaVVmWVSma42rV1uhX5zDdPmbAkUuvybAmjVulnzi0prWtrcxUdFZxz7pO5YsA9CGePzCcISaKuTo8IWl6nGpn8ZQsOclezt8Qn0mmVyUMd6vqf2VdgBCqfJdR2vDS/kq2592lu2zrRVl4UUntr1dMOBGR8IRsPBDjKkwaAvCw+EafFg83SpKgYryyiyIF9I3xtpMNbjCq1KKMvZ7UhQ4eaHh1RFGwL2HvUzObaHlZX+BJwITdOrKPl20kERNFH4NKEAHgzZi0omH98oYsY+ZNNpP+DSxgjz/++K+8tautKtD2Rc2hLXRy+WdNw5dzXV/W0T24oAeIuYVdxIPdqpbOYiCBQBKleniAIZqXuUyHFTq8BBLLdTTCN00r8/RfjbQCABAIcE7WCfIEMpmjFxEEoSgAADCXKx1rdVIzkTUno0OACB0TnUxtCwg7ECIkiAUGpjEFUJRpyygOSrZTZEDM6LGuNNEJpHm545XuF9qDFj6wAVIler0BgF+1WCKnzr5qmtrZVptKRdWOh3jqPDN6BFV725Izbvt6UxLBNQbD4xJiJhbtDDg4kIdhLw4mAhYjpDEb0IabiPM9FpcFChJGUy3WfSlyF7PwQseEoZmpWckSmgeA5jGzohEUKlBy3GaQCAICADo3Mtlv6zO/TzapxTqdgySZQKDzsTASwQiyT0A0KNtJLK2gnCLm6xFJgziCSprK4DdRzFXjhxjEz+PkNWa8MRDmfSMe0jFMbtHI/4iFULBXOlLCaQW98lwncTCRUhXdpDXVG99UdGRAkB0kKkAxh3m4Uxds76g1IxNybFcMj4dSbojqMEIv8gkEwXg2UpZVH/6n0bmISxSYN3TP3No3uVGoVPQOCBCMT6mMCdVUhusZZamZ7dsxzbUL3a31baWt16uR6HAApVAkzCmeDUm+OiEKBgRPyKoOQzSgkQgRFmUXjagQQIiZ8M+G5+rNPh2/Lk1dZCDCPuKzPvnCIeev/I9YAAB8u+0jm7rOhawLCiN/9xU5z970Xq+nb5CJbs8gvApQBCAgT5D8Lr1qxBf2R4c6vJKSqMyzQoAAlFZkQdQCg4d3+GHxszW3HIbTIYpXyt1hEYkDegjN3VBCvNAAgxI2Vp/eLzlkxoKLyfm21fcMeofMpI7sLzbp6H29huUMb4lwLE3CjIwKKkAQLCljrCIU6DUG44sNpgNRycM8RIdnjJkMECKPWpWWvQFtfs7ga/MLK05t4+lXR6cpBbnaBu7325sMTU7plX5P2EUyLWmUUzU9LvkYjcH8Th3EESwpr1F0D6HSGxwlcFFRTujoVgG2lI4LLK1/cEH1Z3G2xMCFjdG2lybbq68pNRDoOT761vMn6BF5ikPd/vtpd7lDhlSfTuZ2R2ZP2b3p48j8IZO6NSI6ztdaoSTlqAQFha80qQZCtpGyi1L1OBEVUVEDkiY5KABhiCr1El9Z0X0NmRsEbJiO/cRqdZ3WxtP7gigI29b9Kd/WdO+Wo/u7sMwoK+3PqDSm2im6LSO5aVTWqG7OY1Erc+QhDq7cJNg1xSUgSieWKFLEct81+/8aJgv1UvLzaUYbJo35Gluo73aZjctbVDehAARENTIX4y4rNb3flNEAevz2MU9sqnmhxwoxYgz46h+T/hjcpLohULPUEAqDgKzWTA3tRBVjZUOa7KaZ5oxKIpDEZA91FicuHTLKbejUxABLzSFNg8dMWXhaFk5/pqRo2kMfBpnmRtkm5GuQQIiQSDvwMjw1tISrzJXzKME5VNXHUMmPS/tJtVNnl1EMgPAcLlJYtmj/myUwMYzo3RMRNzfzehI3ssI+oX+WYe2rY+t8uiCJShlV70/l7A8NiylTsgjy86q2rztSZWrGbWIa00Pm7XznsxmLuUdQRzuOA6A3aGWFPFmYJL3BqE+NMVRDvq7tgHqEtrdw6JGIygB/kB/mMzN48m19/t9Oa+Cv8gUAwPHqXc21mz6u+6QsR6p0SU5JdAsAdmOin5D8BBVCzQCRAYhRGl6gkkUyWaz04agy2HvxgQ8l0vRMQfyeGUMmv767WjRPNO64f8g/JEh+0TX1QHRkF+cVNcKIccWmzrPch2Znfd2SLnjh8DVtukl/zI0+Pn/ilNe/3Q19BUr16vE3PvRPryGFlsTkkqhUlJLdEEEAjGAa4lOJQoUqlBSPFqYQApo8hlhP6qyUPPLcuffa7I4zwEKHv47vOEft5aUqUvQTSgdu5VEMgCihoXkqWaSQRTJVrBiKZI9PwzAVABAIkIGkccb2lVEi3x5vs+jIBW7x7S75hTHPUbjyaPXd7eTom4j6d7lCmWAQAOG/dnVElc4mNz4+8rU1bVP/2XbVLQXqu706RJXDBt9Z+Ib7hj590aHBKo4CAFAFmmJiUVQuiUklUak4JhWlFQcALICsVSMLFapQNp8j9PEjRkzfptPp/lMWWJb98v0LSxz7hOcsWgrdN0I795KUtULy5qkErv2yxKRpSGsbfevex3ays96pjFtd3qt2sgat5+Oz7/hr7cLPuBsgguFipvlSW2uMz3Dc4u3RiDn/xBFIKfVU0R/tdPK2Yy+VkPzqC3x/3d7wd6HsuZy7GpMN/0xmD2AGAKikWWNSeS93QVtiXhBGKyXyWo0jH5k04xaCIE9t42n2iEO7PvR/NWpwWW6vOJt5IIHpNblfN6up/PHq3K9qjLwwwOPtHVRVrHK7cjGiqWkVzQiSQer75Jw7Hjx072p+MUSwkkxL1UXmglzfjOElIQH8jAIAgESalna9XBfNf2XIvSkJRlMcrwIIkKdbH7ilIqYT5V8qJXllmiH69JT2V65qnyqqsSKZX8T/o2aUR/vntyuGdXeepn5xUl+IxyL9VfdjONYXM0NNzrJGOjuOeOke5XnLZjvz2DyvRqAWTpjtiS3Ij8ysTBn0KgAAQqS1jZr/zev1+NmDMw21hgpTouvvE+5b6T9vvXjdDypHaD27bhxN03RdR9/I9UmVGMBjEU19uei2mmj5p71XcIy1Qumvowv+4HxGUHcuj/q+u4fh5XOt8QX5kbkVCadNDvipzhvtql5Vbk5fvTlP0PAV58/IcYuYcDQoTZl0wdMYhv0bLHS17Ex2rwtFEQBkt5VDxaatB0Od6EiP8O15FQn1ecs6j+6puV4N/34+mzhxljO+ID8yyMT1CL4LqjYu0Tc9dOHEaz86gNKH5+V9fUvzOxBBTtCqrR0SvvuwiONEr0SwuoEXMEaKbDtr/oKv/3ZLnv62maMuent3A2r4fNL8C7ZXTnclLi6IzK5I2izfu0aok2y/wQ4xAJckr9pREGB0RDf7zFhHee4gCAiXTSNBxD74Waen4JeKBt4ppUwXldlQSPY4LGo0iUtYSTuV9Wa8bZDfuNfIPHF34KIXgbKx/7m5Xg1DAAApHbWK9ayu89xu7eSR2RqKN3Hk1429++L42plvXbn3dUj95FQDEXThfsAbcgeEQHBxWWcFAPCk46Xj1y6pXLG7d0l2TXenokuY8gNiyYHzairLhROXpHA36b/JgUCI3pFctC2v36ADKEAg8s9geNuot8IJShPyVaqcZswD2jvwulA84qq07VHOeN2R8I2t3KKu9OimjAwgbPAZth+n3mgwIEtSl/Xw934RQNUfoUAApuamvuo7C4HweBr73VFdsamxnc3rpyp/qYI3uAdUDQC4o1CeivU42V4jH/08duk0955vEuTN9UYUQADAlr6zaAqeSEGkj2hbbEdFiN2XWvxFVqfZiIiqaiJkFxWDppr4dYrlMg7mMEVPGc0DH+pPtjoiZcPmCjDbbqPzvLIQ/TYDRMnDoBn5juqUbS1af4RQbkld3cXeuTmAaN8DwhToQpR+tORKqnXnospZsHlO4d41XbNOZu0AWiEsUwOXDvVuXTzx0KJSFcMVynQoPny0/uAD5ubNl5eNkvwHwsNPmFsgFiBabrLjKQS/P3XTobxmh1XMYTQzwRxPSm5qGGFr6+299rPdaWZRfmH5yfSedI8wGC22nGmJtnei7etur9Y1hxGMVVQ9/s4IcxmC+r+h9/fgwrXpG9u5278KfkcEw4sc7lYpQ5eq6winQgo52nF8f3jEr2cBFTPnZ6MlbiuG4bU9UZ4wAgD2hUaN8TbGZDSWTB2XTX4uT1a+hx0PE02L7WQEw+9L3rXH2wAMqKgSYVE14JigMi2ZmtqW2ztDIl0y/uyLT6H3VBF0Qel4gO2J+9/TkG2CKFKdEkCRcLnpz0mly0libfLtruicKzK3fQJkNPTmTLeDVCOiHQBwKCTN+BZD0GyzEohjA2zvJ8pwrTcEdQGFhKROpY0vB4ylR7swqIZ4zZoKxsx5bZmcsc6ae/ry3tsSl3Ea4EwyCSBEUzGscbGd7seQ+xNLgoVVkJSyGMzPYmlZIVG+xEi3ZSJWBmhwQsUIgiBOxf6pIR5obnxj8zqSwACAYg4DcYQMCi3lBiBqqh5f3uoJ5DkS8zJ/aM5cty3EoCqvkgCA+bnEqxVpR7oLqgokdAAAkk+Y5OQvxzdKySUj7EeuzH+2MP5DYv7lA4FbjtGP+M0xcx4AICMb9AQ3EXZ9PNXkkqIAJyQZJKJU3c12pgtD7k4+1Oo52kogkgYAwKOSlMWgaVnyMkKeDk/IWEbRiwNvkL+WhXAmvoKxhkSZKzZgrCpl06gMAQCKjQSKJqDYnz6XDg4mozO5+xrTF++KUahMsLGpuYa5FS6cIACGAkUEAJRQwtrpxoW2WKnQeeL4LkwssOk8TnscM/6QHWvWF0Lsx79Oh/G8wrhpMLXcN9UmIbKIIaD+NovBj4ElqX82G7dYslBWUc0EERZlJ6nSmOxm6Na0xmCorMke2uvynNrMU80IjsvkpHfgCZnu4FQrSfVwrMmk6jFDTTI9zgYQIOQbmoL8w7XuFSOaIM/POEBxVEzW2x4/Gri/OpAmPRzhMsl9BQBbfkHx2LL8Mleo9IOfVNzbMNeyvV0P7+gO8ypCm+BAacJ8Q0836/2c89S+ebgVzyPkiFFBYDMm3ZYKUs6J2QVrd/VFvQyQNUzSIIYgAOBJCU/KCAB8iYFKSuVKFYQQQU6agzyVL3S0HHbY3Z4kJnlpiIH0KCsRkzQcUawkogFEhlRnRrZSiKgK8XzjRbwwXLLIAVSRwiK4Mls+C+89GqscYzt2DPV+cqxfURQKx1zYz9tQvuA9+2B2K507IAUAgHHO6sPhQRfTXSP0vEbQeXS3EkSE69MJC44Dp9Ugji0wIoKKKFBlMFTUyH4eFTWNwfCohGjwVmsBjlvbWptOYelJWWisWhM7NN8or79mkJ4bZtHVpalOTnbTGKuqFkIjUERQhSIjRMEwXjYZ9EcbxhoWkGZGckrNw/Hony8cdkWZabN/woV5W1SC2ditXPXB/uy3/BHp5xoheip/xGRuov1gfbDk0fOGPDS9wpLuGeM8BrPUbqsnkBwryBgEwIppioWU3TSkUFTWUAniUUmxkkKBfgQ033AWyDPsCOyd29XeeDItA7OQiPbFg0dthQt1lrJLKnunh/pSUxyYoGJxCQAAFAhpVHZSTEsakOgleUYNUA67qb2juLebnObdc1hXfvVb39xRpe2TZw631FnFjlbMtTKTJentGZ3zFDb/UqbrNxyKDY+YSxZ81nLdps6kMXtm1u7qow6gZllM5OZGtboL0VKACIlESsaTMkQQ2U0pNpLs41FZuyq/BqZ3Iyjmzh2f7v5EFIV/g4XO2vec4qu4WKWgzn7p3N8PPmd6IMSXGlFelW0kokGmndW1s4iiTVFsbVEeJ2hZEqwGqbHOc2neJgDQ9bxnlkOeywT+1nDV0tJlJ652vxRM+L6Ugmg/6eIj5PSDw95Y1nTz9XSTi1CPYjk6ITDSVMOzWRShyLIaI9E14fTksjw6IuNhEUDAVRipLg5LyXyZKa9DIpjLusQFPDoUKmE0vjLUO7A7DFyV8eRPFoy/C7RvFyM7HEbOZPMMtpYMDYXUvv5Ys/zYseSIVnYwqxqyoabF1tG6QSK5t603y2gqzE1kWbu2dI1No94N87JGunVPHrQvrvikJ6jvAicN3WYbotflKvM9ykF/kKMt/7oMH85+tC5eHIoMff/aszBV+SJCL3K+PZY+wqUcJGFAUbQhyO1Jyrp0m12HdLGoZiQwVjXVJM7xcIkjUs8Ey3iMHpvTng7sDMlnjbpwndU+cPBystoUYjSZaec5Ya7IgDZy4V0uK/R4h+eayyfayXRVrxEBoqDZErpVJSZEhpKsblcRJgMnlMXbP0RHT2v/sn/GtqbAt92pZjJnb2vxG2c/sberPILkDKAJwvNs3DPzx5U7dMuqEwKhBwAgAFzJvHa27+ijR+/vMpe01x79oEOTFf5vI/8Y+QhD8xhFoTVNea9dZkWpxmNfgDGH4xIiayObA7PGjt3VKwQrdbME9LqiAzJwWEauHDlpEY6f1B9PtUc4nFljzrpCtN/Jm26EEMD4xnCq7rGujhiJNarQg4K1XlwxYBqNHkjwiqh10KospXx7qHHc0SHMgWNEbkMSvDGUv7y86MbtT7wz8YEp6Oe/1GLJ9LpNTCyZauqPzTfHEaihirjE9tSlJV/fte/pf5xjvcva8ZmQ06vPvbPgb+o61eAnrPoAQ8jbqqOtZRSiQsWIRwi7M6jILvrIMN8rnnCc5Zg+7voC7dvY71d1TCAoI4afag0+TdREUtSQ0fMOdUtv7fcytlF8vCWeo//rxd5tE2wdE3yRAgJjFaqLF7MZRFBbelWN1SwI2l9LvDr+ab0USlHWcS6ywqlvxsdfsvXl+4a8/ee8JTax/UQVcaPv4TbzkxsOz/gi+q5UWq7uXTvqMq8+cuXu1yTaWe4yF1lIjTIMh9tn5Gz6Yr9NCWI4hYsqEbCRZD8v+nR4VPoq1R0YbxTydBABdEs6M9KiEvii/dyD3Zs7FM7j8Z7azF/V3cXYK5fX71i/gi9zTUC1Dl1dyj/D/daxhMoDqdJEt3OooKlGPENCi4KiAOZPEFSMf3PEndcdfHXEZtQj9A820NcP8y3Z88p497Z1k6+uS5Sv655xKDIkgXo1nEQldn26Z67vy4vzNiNAe6rqVgQMemk49my9MHu1P4xbXETL61Meunp30ViXOK9bkDUJQXUWIaEZaKJfwFNyIJtR9DjZJ+AxiS81oqKKRUWxQF+Mu99Z8meaps8ACyMcAh0RogLYYunCk2pyqovs4kQriSpQV59WzYRmwPCElI/xWggRAbDnKe4sRWuofWnog3c0/bXPUnKdL3LLrFEv1u3+Jnrh1h1zyuiD5xXsv73iA6MWQlQFkkxAztofGnH/3rsx4GnWFd/sjt143ujlTbuqzYUOuX3lpMVLD7r8mMFl1owICKZ4FKPO8WIfxDS6g02c6yJCIp5SUAXKdpII8kRUlt00hPCeylkMM3CvxL/HgiLLfOzgSE/OTlsKD0tkgAcIQFkVEqiqQzEAIAoghgANZleichPGkVqlV0MRWFYqALB/BXX94upXPmwRP3hpb4IVnpmonzc4b/IK8e3msR+hMKLgUcZdKHRmU3CPaF9oD7166dibPtq3sYPZvGxPVNOVoIffnXzXY4etu1Q7AKDDQqAAWFU0xPXFVSeeCEpZDKJAqpvjKk1Q0BAIiagEMVQx4UWiodzzqxp8Tl+njATqnXTjjUUxqk8gYpJiIWUnxZcaIQYggkjZjGoiiIikMVgpl1QCOJajoagGAMBxWFEuDDHWfjX5Yjvd0En7Eo7SnT38psagKMmLCrH6u87ykApEkCtKTVtunjyOiPTzYGdT79cxuluf24U7L3SvXDH+plv3ub5Rvk9MRqxEGgAYRmiSXdOblpwU0CDVwwt5Oo3GMEHFo6KYzQglhnzN9FhpQsevSadTp7Xx9L7Q31UTl6czuqPFQkvNuCyqk2ea0mI2ozhpujWTGa3DkpJsxPGM6suH8gaMqlR+SIehKFzVYf+4171s1MN93CfP192+hitaxZmBzbS8sdO0Ya+gAgRRtnSkybW7DisOiTbv2MtDxjEZXf/Hsa/n63toWpNVFP4LpqLDewkkux+DXnd3fwgjKdWAq2ZCzGLwlIzFJdlD0x1sOeCWTogWF00NCxW6vjZj2WkyPadhQVUVEPmwp+3AHf4C2W4x7o1J2TTGqnQnJ2YxqgFHeRWPSECDYr4hT+WRsJ7M+zH+21Fner47Xyawi44Mns6EXx+7mFdzV3XO/iYwKaIvfqBV1ig9AOAQyDvSxyOIWiLtP9+3Y0HO5ixDlMC1/DwJALhiWvOUrcMEEgcAAAR0mAlXALcb+5xZSD+nYmlF0+NMWwYV1MwoK9OS1gz4oSE5VzVZp/bWLrDvVBSp6D9kgc2kGUuZLWfSmKYVB+IGxUVRHVxmmJnqE/TVCanIYPo2InlpKipZo1HjTNmioci/WIgkiGu+LZUJDACgYcgWybm1ylGsZK5wfPBw5WsZE5bAvRHJIqu4DhecZMwkhkAEGAo1k1nJ8ko/YBhTzD7l99/fVQoRAAHotBAjAjiF9I8yjz7eExKKDNrMGFYAABIxSURBVAiETCOnmgjrVwHZRSs2QteQJkLi9ixLrZy7NLtgxqmNPC0LJrPVdParxbJcNmzOS+s+XtG1XcrTYbyKsYpYasQiguKkNCM+5nB8Ska2zkQIANA8GQAAIXLLxoIu4idNjRSnjqkSpx5HMMWcKpWpi3vc5qEZdYgR2aB1hTKrjFlRLOJWpeszjvkKSf7QrQbvmh78+n3Ll4oLANBuJWA7gLihGFOYdk5jMMlJZ4aZ6S5eYzAAISpA0UNrdvqJoivu+N0tJHma8hz4lT1uOEGUVIx6felfNly9bEb2aENIVYwE0CCOIqWKbeSG/qEJWZzCkyk0A6A1TwUAvLnLuYb/MVahWeXKXZHNK7oerE5QFSL7UIL8HR3XLp6x4JPho648d8HepmSO7t4Ue1tSQyD9nPnwXPexlUbpX8dwDNXentPmkXgAQIeZtKqYzEbX13dnRls1GlPsJJ6UNQZNTbADCNC4RMQlIiLOGDnl11AA/t2e+KkTzp464exD29/oD4RN7Jua+QI2dmzTXm3tOHuBTVjQH8kYoM2mHe/U31tXDKnv7V9wJHFTXcqmQHaMIJ4v8Gh2a2+x1y6bjKbvsmwoipGUKxnDoqjJd3tdJqppa3TUc+bD7xgM12fK57MkqWU5pH+Mb7nowOAuC0ECQEvY3hI7RFA8KujrkhBDUUGhEETTYyhErimauWTG1RXlp2nkOQ0L3+4/eNb4sSd7xps72Ji4PGq61iiu5+gxB+fFAhI51RiX2zEiVxVEcPWW4gxF/GC/RYXCJF47j0+Lvq9bRrbTJQLEz08cKrX9UJiBGKIoqGF1Zo7Czi5hty+4vZONBLS1OuI58+G3DYbrM+UL2AtGJJZ0dr2m5iQA0KdBdncyAkluqAVImkYglqBmT8V9+SOWnnPDjEnn/hK2KElHjzeMHzns17Lw5vGUO7u/NGfg8DvSX8/rlpgzb8WJBU7wLs1aEADzXaq8DydLlAc25Tbxht8didxUlzJCTZkqKOdIaY6uDpz/QuyyDseo7wqWkJOKkB/Kk4jVanq95/yN9jkAAMRwxc6GTQuxPZNv2sYn43CdHnv+e794fHbvrpXmbhotCuC+HNgr01iA93DCkryymWd3p7D5ntLLC0uGDgj76c01U3JPWaFTFOVwTS381z5vt9uv2dguSdKAzzg8lWb29QR1RRH1psBMZ5MIERELcE7tx3b1UPHPmM0ruv5Qn9DNyghPJt4uM0zfW/z8odJ7M3e2O0b/ULNVCH2K/3HSKhrVqX0f6kIEOWSaswwuXr+DntNfuXsOKj4aR3wK8ry57hLn/fH+fgKRA1iBTaZ6eCIuXWzRLhpWm9AmWJQ1VvvAhb9ddf4XWsl8C/XdT5Zlaxt+zER+n19AUfTTqvYndnSX6GWfw9rYF3k7ZON7W2dW+n45or/h69rw0O2NO1GkMsvYU+4augtELimOmzdTBUF0dFqkL8jwC7l/tlHv7PVsYxyaBvo0GaYbcVB0IbF3lvh5OAOr8UklWGbqyEGJeNxqtSz51H/INbMg3TQDbOtjKZGyKu2rD3L9LEkc3Iuujtlsg7nCi1Iwhno209mCJtMwOkTdC+xP+pwzhhQ0hdFv2mSPcwptzP8lEcFYfPbnPWlBfn56kaKqf99Rd9v6upsnlRj1up+wAAAYU+h9+3DPY43k0YZWmxzfwVkPJPByGBqc8/NOuZ6ItGhl3TZlwhfdtiEGamz20XJkqBs9Dqpo/NJM+hL+7x3Gx9pyrbJ87ahh/fGeAEoRQUEo1UZ2fLl0aKbSHMPVjm+JObkWZsHgrEQ8brFaf38ISDrbUvq9udaDF9Ff1O/rDvoO0H4WT0iKjUoVGPcGDB8pWRZzvPSytApBrI1gxvOjVe+USm9HjL/q8Ky9bFF3X+rqGefqdIYT0cqyfPFH1Ueh261EbYC7YkP3JxHTsvH6ieX5P9zz406JYdi784rNGr+OdT/R7wMAaDh14z75cEvXiYOmWfa2vXK0fC4h8RnCdn9NTis73uYsLytX+LsTT6dM83aVrkG8KoHuIuwH+5uGiQUIBEKxkWlOVeWSu5vioZTuI/HqAf12XSCPoXEFL+/QduMxSfFQAEE0A043p1EZwpr0qy2eGQfKPhxhsNyXGOZRhg25VYHUvYdGaAiOmXzb869/7uvWnzUZ3bPm0DbJCwAIUJ7Fx40dhPtKa2ThpEEn3vOTeKEwy/3GRApVJA3/fsZmSNP8TcH2/tB3PyGEiz6uOgSyVJ0V5IwmIZLEbPdUDXEXjPOnHtnvn70V86CCptgo1UIqZuKNPMcKLAQUjexiAYYCCNYFOo7Hc/rogfewGnKkgpjfr48qJKbRKJJRuUEmIV8nuym+xKCYCSmLVmPqih2G2fsqVh4cGlTxl1unBYENyR4uZw+BCLos4HrlqyM/EPHSl0deC36/BkOcBACUaeG/zR+K/LT28fOo6dLxg+7yJU680oPZZ69u74/EAADVze3reA8AwCAFPxx+zfRBfZg515+S79/sHz7p3vkT6RddWfnpNJaWUFamuni6LaMRCJZRrEWEkVD11YlWjvGhm/8gLhuS2QMTwUw6zbFsJp2mMqFBiW9fyfpLRwD/WoxgrFKWTAIniQoq08YCFDVUxVUDLrsZ0ceIhYYF3ilPPLK7JUau7ZDonLJbHS/ppRAAAGL4A7VYLJ4AALy3q/a+BubEeodRSn56QbbZ+JMpAwbs6JEVed67B78Uv98mKS78TMH9H3fct/G6ibwgln4a0VB8eckNpJQwqUE/MebJhnuFYN/VOdrNI1VC2JdIK3uOffnXgybeQck+HSJoqKheOTSxdFigLYofOk6IAB9kGaV1tOetzSAA9FPQKyIJigr/Ts0rzNnR0uy0S4NdUkWxPPqJ3DhBCgV6zUhgSRlPyhqDWRV5vqPs7qse2Vrbt+SwUuaJXK5bbsKTBpfhkWMPhMlChya03T7is8Ot1x0C8gkdU5gsrJwILh43QEvJABE0gRMfXz50GBIEACCaenv2K63JnAuyl1+24ksExZ6tkIvF/ce63JKoufPorfWlj7vuOqss+B5X/G4NqcS/8Yd1H4rOdJlRtZJkD49lZFWHIYL6ZP3iy+pXbTM9mMieF3CqKRy3IoCzqYVPJwkEWEShy1OxViw9aP/9C+m/T/Xv3N1dophwTU/QbSzdksE4FRFUgCJxE83I/DOHuCXNNtpAPl38qD/mJvWUv4t+dsgzXimweo73vb2N1x5CTqQA0dTny7kBKQAni5osJuMXl5ae/UmbR9uR4shQyliCHSfxtsmflq6d7cq3jnt+j2YjE/XHBjmZRHa2toT/c5k6eXdz/kb+H2zvB6JMoFDjy4x4WkZECHHUxEohMxY3lHwDSr5JA5AGI5NbXBMenfaXhEGvtOfL+xfbH439SaX0AADwL/DDjCaoL9mN14sF+qwa7vJiNFdn+Lg77xXv9bbuwJWWjdPcu95suWKyZy9QlSZt1Oqmi764rPiT6p5nO83aCT2OCNTuyYrce/74AY09KQsAgGyXfcslyvRPpyASuajw/RS070pcVIoevebTow+ePW7FxefdsMZdQqw5r3Dfio7LZhnXY5j2wKRVHUTrMupuJM6OTh+4xJHvrbRbGGNlaUV3/VN/6wAAAJxPZMO2En37IOJQ+T6qvwkrGanE1ukK48hVujd71NwmtrAfL1UpPUDA41c9PXrcjHa/PxKNaLOIv335jzfwq01F/ffanxuZ5f+kbgqhZBYPXtPSZ/k8fjlFTv3igvz7tnWszXggfmI/HbzdGXzh4gmneG/mNL2v7f2h81a2WPHqKmnyg77HipDamvTwV5JPXedOPjOz5IWdbW81xNLGwhX58+KqnZTiNKn2Jm2HpbO3J87lUMcMh7yw1DhncE6sc1ld10pN0ZxagKEsigBbj4ypXH0wOF0g63AxWzMfIjJPj6TwXoe+IcJRfXjBEHsn4/na6SnZdKzj/ab01gAiMpY55PvX5K/si+hGFIbq+z12A7ui7rxq6dx7R+WO9lmu3RZuQX9SB0U09S5P5C+XjkOQU52eT98B3B+Jzfu0sScTebn0TkHBKVw9Ehv2IvdiRabhlfNL9BRx9WeNE9ybjGpkcna1lJE5yvlcyz1/Kn/4WKSkX8v7KHETKXMj6OZB2t6CzLFZo7wGHZEOHQjRT9M9MafDgSBIJBxG9RjuCRvJoJ5973jqxp6+PT2WQXvFKw+zJjfZCSXxkYplQcn9dOfj2ybNbYl4gcht7Z+yLzIaaJ6PrhyxpimxrAUVGOuJyDFFfKo4s3TO6FN0Lnwnpz9Zex22b64Zdt3K6mf8D13m+liLBHsMRTnysUeK77x7073Dsoa/Mc15w0clMfO5qs5McqEpuXV2LJJmcacTZjq773M+yqv0K6knrcaOL+WpTx6yuhnolMYNLaugLKzPaiVQJArihMHs7+kKpXs7+Um9kl1PnVuUbmWpkB1LPjfsOSmegrjBiSU0CLYEz83Smp9qeaovYy3lW2+a4rjyy0CxYdd7JW/d2/FKNz74O9gGKfWP8cQVE8ec1kDwK98MAABomvanzVVvNfgnO/Z9kFi8vPCaWEvIkW/4o//5NJo9FWn/prZBMbhwk+uCkgPDxK80kunnnG1C8cX2T1uM095qufTvI++v6sge6uvv61Yws2lPcPSIvL6mLpPVSbztv/z27NcDMXKQs1NMCi6biKKgX3DrKPmB0Fvv5V3EYTaci2I65s9tf2jXKrRoCCZ78XQ4r6iyF1AvV96TZjGrSSVNzMLjKyGGl2rhlXOyhxcNcAgaUH7tm4QIgpxVmjXSzLzaUGCSm5xCw6yh/kQKm5f9VaI7ug1Olh0liJDS4t2NAftObvZxMGWsrzUfHHe5QD03CAXaRHeNwGuyoOptTH/KPN5eVd/vmZjbaJP80SR966BP1rWd7ctFcnXdQaJcl2wnHPbRnqb1XdMGOTp1Qt8zHY8cjI5oi1hhbwNgI8CcTWfn3Zj32kLPRwpCmRlxR0NhsS2wsXfa79zcmisG53v+jUaJX+sLP0gynXl4c90qf3istuHy8h2sxpCZMIKABnzy3/uWsJgFC7UgqX4gZqDRhdIWk5UgSTiEPhqU3DeUf7arpfi87F0sMEGe3RMZP63oGCKkDwfLFw3f9Y/D04aXpAxK4K2mSx6ueG1nZPzB3tKQrrKdL4DpGOBiSLxHs2ZDS47qyM9n9/1t7CMrGmZfnL2hL2kuzMr8tfGa9vSoF6YVXzi2HPl1r1H+dhYAAADA/Y2dd33dQyEHxJTwx+HLu1J2Fx0PxsgU6tkQm8eQalWgMCOggI0gbBQaHICxANpkRlPZ5oSLjloYlhfQseZDgSgd0jx6NdnIljoMGY02BWVvLT9cz3axwAiEJMLGkXQIWnM0gxMxOqcbN/KICcWQ7dJF11pfi8bQq4vX1SQHvdtyxcJBRX+cWWE2Gv99c34jCwAAoGnayn31T+0P9yvqve7HoyG1PC+D4UCHcaJK1oV825MzGpAJEqCRdBjwSSCxQxjxzetmtSWlnowa5NSeaBJjDIoGeY51mg1mCnMxmE+PpYM9d37VrFJ6QJug3q5afRBBAQCL9c9ONW8VFTwWR+5n1xCQu93y3PL+JRfm0I+dW1RykszY/ywL34ksy6sONC07EmnLcDPITweZm216DkdVCnBZOXhnm8qhpnuSq77rX7vMEll51Y/pzI729rz8fARB2v3+gsLCH64HgkHfh2GV/PlLE0u9j2fxNQBqXkvmjqZXE4hvYZZ8z4SsyvxfuwqeTP7T7zURBHHl5MELJ8Fva1vfqL3ttY5odqJ1gXMNCpQNxyacZ9tMkyhMfj9LS8w/Uef2eGqqq10uVzL5k1Os2+UySy2xX7Cwqnvubfb6TyKL5C7n70fmXDfa53We/s2wXyNn5qtVCIJMGVoyZSiIJ5KfH8tZ3Tpmb19SoKweMtis/ZgLLTH9pBO3u6urrLwMQRCcwEPBoMvt/mG0Mgu276efa0M0VVKz2nVvLJtumjioEEVP09T77+H/H/rWZzKV2t7Qu7Wb29knNEl6hTZ5xdChq4qy3T9uYOl0uu54rdvjCfT3j58w8cQI7+WtR++poyFGGLjQeAd6bjYzM984vDQfRf9HPkL4P8XCiRKORJv7I4NyPRbzzxPhfn8bAMCgN/zgCD9Ic0c3K0qDCnJ+ZX3pP5H/Bgv/++X/f/cVAAD+D33CphLk977FAAAAAElFTkSuQmCC" /></p>
+
+<p class="Texto_Centralizado_Espa&ccedil;amento_Simples" style="margin-left: 40px;"><span>Minist&eacute;rio da Educa&ccedil;&atilde;o</span><br />
+Esplanada dos Minist&eacute;rios Bloco L, Anexo I - 1&ordm; Andar  - Bairro Zona C&iacute;vico-Administrativa, Bras&iacute;lia/DF, CEP 70047-900<br />
+Telefone: 61 2022-8801 - http://www.mec.gov.br<br />
+&nbsp;&nbsp;</p>
+</div>
+<p class="Texto_Justificado_Recuo_Par&aacute;grafo_Maiuscula">&nbsp; &nbsp;Of&iacute;cio-Circular N&ordm; 26/2023/GAB/SPO/SPO-MEC</p>
+<p class="Texto_Alinhado_Direita"><strong>&nbsp;</strong>Bras&iacute;lia, 17 de mar&ccedil;o de 2023<em>.</em></p>
+<p >&nbsp;</p>
+<p class="Texto_Alinhado_Esquerda">&nbsp;&nbsp;</p>
+
+<p class="Texto_Alinhado_Esquerda_Espacamento_Simples"><strong>Aos Dirigentes das unidades vinculadas ao Minist&eacute;rio da Educa&ccedil;&atilde;o</strong></p>
+
+<p class="Texto_Alinhado_Esquerda_Espacamento_Simples">Institutos Federais;</p>
+
+<p class="Texto_Alinhado_Esquerda_Espacamento_Simples">Universidades Federais;</p>
+
+<p class="Texto_Alinhado_Esquerda_Espacamento_Simples">Hospitais;</p>
+
+<p class="Texto_Alinhado_Esquerda_Espacamento_Simples">Fundo Nacional de Desenvolvimento da Educa&ccedil;&atilde;o (FNDE);</p>
+
+<p class="Texto_Alinhado_Esquerda_Espacamento_Simples">Empresa Brasileira de Servi&ccedil;os Hospitalares (EBSERH); e</p>
+
+<p class="Texto_Alinhado_Esquerda_Espacamento_Simples">Complexo Hospitalar e de Sa&uacute;de da UFRJ.</p>
+
+<p class="Texto_Alinhado_Esquerda_Espacamento_Simples">&nbsp;</p>
+
+<p class="Texto_Alinhado_Esquerda_Espacamento_Simples">&nbsp;</p>
+
+<p class="Texto_Alinhado_Esquerda_Espacamento_Simples">C/c, para Assessoria de Assuntos Parlamentares e Federativos (ASPAR);</p>
+
+<p class="Texto_Alinhado_Esquerda_Espacamento_Simples" style="margin-left: 40px;">&nbsp; &nbsp; &nbsp; Secretaria de Educa&ccedil;&atilde;o Superior (SESu); e</p>
+
+<p class="Texto_Alinhado_Esquerda_Espacamento_Simples">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Secretaria de Educa&ccedil;&atilde;o Profissional e Tecnol&oacute;gica (SETEC).</p>
+
+<p class="Texto_Alinhado_Esquerda_Espacamento_Simples">&nbsp;&nbsp;</p>
+
+<p class="Texto_Alinhado_Esquerda_Espacamento_Simples">&nbsp;</p>
+
+<p class="Texto_Alinhado_Esquerda"><strong>Assunto: </strong><strong>Informa&ccedil;&otilde;es sobre os prazos para solicita&ccedil;&atilde;o de altera&ccedil;&otilde;es or&ccedil;ament&aacute;rias de emendas individuais (RP 6), de bancada estadual (RP 7) e de comiss&atilde;o permanente (RP 8).</strong></p>
+
+<p class="Texto_Alinhado_Esquerda">&nbsp;</p>
+
+<p class="Texto_Alinhado_Esquerda">&nbsp;</p>
+
+<p class="Texto_Justificado_Recuo_1&ordf;Linha_Par&aacute;grafo">Senhor(a) Dirigente,</p>
+
+<p class="Texto_Justificado">&nbsp;</p>
+
+<p class="Paragrafo_Numerado_Nivel1">Transmitimos informa&ccedil;&otilde;es relativas a procedimentos e prazos para realiza&ccedil;&atilde;o de pedidos de altera&ccedil;&otilde;es or&ccedil;ament&aacute;rias de emendas individuais (RP 6), de bancada estadual (RP 7) e de comiss&atilde;o permanente (RP 8), conforme definido na Portaria Interministerial MPO/MGI/SRI-PR n&ordm; 1, de 3&nbsp;de mar&ccedil;o&nbsp;de 2023 (SEI n&ordm;&nbsp;<span contenteditable="false" style="text-indent:0;"><a class="ancoraSei" id="lnkSei4520714" style="text-indent:0;">3887532</a></span>), e na Portaria SOF/MPO n&ordm; 14, de 16 de fevereiro de 2023 (SEI n&ordm; <span contenteditable="false" style="text-indent:0;"><a class="ancoraSei" id="lnkSei4527388" style="text-indent:0;">3893521</a></span>).</p>
+
+<p class="Paragrafo_Numerado_Nivel1">No quadro abaixo, mostramos os tipos de altera&ccedil;&otilde;es or&ccedil;ament&aacute;rias previstos para RP 6, 7 e 8, bem como os prazos fixados para apresenta&ccedil;&atilde;o dos pedidos pelos os autores das emendas e para encaminhamento pelas unidades or&ccedil;ament&aacute;rias beneficiadas ao &oacute;rg&atilde;o setorial.</p>
+
+<table border="1" cellpadding="0" cellspacing="1" style="border-collapse: collapse; border-color: rgb(59, 104, 185); margin-left: auto; margin-right: auto; width: 1140px;">
+	<thead>
+		<tr style="">
+			<td class="dark-mode-color-black" style="background-color: rgb(212, 222, 240); width: 52px;">
+			<p class="Texto_Centralizado"><strong>RP</strong></p>
+			</td>
+			<td class="dark-mode-color-black" style="background-color: rgb(212, 222, 240); width: 39px;">
+			<p class="Texto_Centralizado"><strong>Tipo</strong></p>
+			</td>
+			<td class="dark-mode-color-black" style="background-color: rgb(212, 222, 240); width: 796px;">
+			<p class="Texto_Centralizado"><strong>Descri&ccedil;&atilde;o do tipo</strong></p>
+			</td>
+			<td class="dark-mode-color-black" style="background-color: rgb(212, 222, 240); width: 122px;">
+			<p class="Texto_Centralizado"><strong>Prazo Parlamentar,&nbsp;Bancada ou Comiss&atilde;o</strong></p>
+			</td>
+			<td class="dark-mode-color-black" style="background-color: rgb(212, 222, 240); width: 118px;">
+			<p class="Texto_Centralizado"><strong>Prazo UO</strong></p>
+			</td>
+		</tr>
+	</thead>
+	<tbody>
+		<tr style="">
+			<td style="width: 52px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">6</p>
+			</td>
+			<td style="width: 39px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">183</p>
+			</td>
+			<td style="width: 796px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">Suplementa&ccedil;&atilde;o de programa&ccedil;&otilde;es inclu&iacute;das ou acrescidas por emenda individual (RP 6).</p>
+			</td>
+			<td style="width: 122px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">De 22 a 31/8; e</p>
+
+			<p class="Tabela_Texto_Alinhado_Esquerda">de 22 a 31/10.</p>
+			</td>
+			<td style="width: 118px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">De 22/8 a 4/9; e</p>
+
+			<p class="Tabela_Texto_Alinhado_Esquerda">de 22/10 a 3/11.</p>
+			</td>
+		</tr>
+		<tr style="">
+			<td style="width: 52px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">6</p>
+			</td>
+			<td style="width: 39px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">184</p>
+			</td>
+			<td style="width: 796px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">Suplementa&ccedil;&atilde;o de programa&ccedil;&otilde;es inclu&iacute;das ou acrescidas por emenda individual (RP 6). Medida saneadora&nbsp;de impedimento.</p>
+			</td>
+			<td style="width: 122px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">De 7 a 16/6.<strong>*</strong></p>
+			</td>
+			<td style="width: 118px;">
+			<p class="Tabela_Texto_Centralizado">-</p>
+			</td>
+		</tr>
+		<tr style="">
+			<td style="width: 52px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">6</p>
+			</td>
+			<td style="width: 39px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">186</p>
+			</td>
+			<td style="width: 796px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">Remanejamento de GND no &acirc;mbito da mesma emenda individual (RP 6).</p>
+			</td>
+			<td style="width: 122px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">De 22 a 31/5;</p>
+
+			<p class="Tabela_Texto_Alinhado_Esquerda">de 22 a 31/8; e</p>
+
+			<p class="Tabela_Texto_Alinhado_Esquerda">de 22 a 31/10.</p>
+			</td>
+			<td style="width: 118px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">De 22/5 a 5/6;</p>
+
+			<p class="Tabela_Texto_Alinhado_Esquerda">de 22/8 a 4/9;</p>
+
+			<p class="Tabela_Texto_Alinhado_Esquerda">de 22/10 a 3/11.</p>
+			</td>
+		</tr>
+		<tr style="">
+			<td style="width: 52px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">7</p>
+			</td>
+			<td style="width: 39px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">185</p>
+			</td>
+			<td style="width: 796px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">Suplementa&ccedil;&atilde;o de programa&ccedil;&otilde;es inclu&iacute;das ou acrescidas por emenda de bancada estadual (RP 7).</p>
+			</td>
+			<td colspan="1" rowspan="4" style="width: 122px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">De 22 a 31/3;</p>
+
+			<p class="Tabela_Texto_Alinhado_Esquerda">de 22 a 31/5;</p>
+
+			<p class="Tabela_Texto_Alinhado_Esquerda">de 22 a 31/8; e</p>
+
+			<p class="Tabela_Texto_Alinhado_Esquerda">de 22 a 31/10.</p>
+			</td>
+			<td colspan="1" rowspan="4" style="width: 118px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">De 22/3 a 3/4;</p>
+
+			<p class="Tabela_Texto_Alinhado_Esquerda">de 22/5 a 5/6;</p>
+
+			<p class="Tabela_Texto_Alinhado_Esquerda">de 22/8 a 4/9; e</p>
+
+			<p class="Tabela_Texto_Alinhado_Esquerda">de 22/10 a 3/11.</p>
+			</td>
+		</tr>
+		<tr style="">
+			<td style="width: 52px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">7</p>
+			</td>
+			<td style="width: 39px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">187</p>
+			</td>
+			<td style="width: 796px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">Remanejamento de GND no &acirc;mbito da mesma emenda de bancada estadual (RP 7).</p>
+			</td>
+		</tr>
+		<tr style="">
+			<td style="width: 52px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">8</p>
+			</td>
+			<td style="width: 39px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">188</p>
+			</td>
+			<td style="width: 796px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">Suplementa&ccedil;&atilde;o de programa&ccedil;&otilde;es inclu&iacute;das ou acrescidas por emenda de comiss&atilde;o permanente (RP 8).</p>
+			</td>
+		</tr>
+		<tr style="">
+			<td style="width: 52px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">8</p>
+			</td>
+			<td style="width: 39px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">189</p>
+			</td>
+			<td style="width: 796px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">Remanejamento de GND no &acirc;mbito da mesma emenda de comiss&atilde;o permanente (RP 8).</p>
+			</td>
+		</tr>
+		<tr style="">
+			<td style="width: 52px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">6, 7 e 8</p>
+			</td>
+			<td style="width: 39px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">120</p>
+			</td>
+			<td style="width: 796px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">Suplementa&ccedil;&atilde;o de categoria de programa&ccedil;&atilde;o (subt&iacute;tulo) constante da LOA, acima dos limites autorizados na LOA, ou n&atilde;o autorizada no texto da referida Lei.</p>
+			</td>
+			<td colspan="1" rowspan="2" style="width: 122px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">De 22 a 31/8.</p>
+			</td>
+			<td colspan="1" rowspan="2" style="width: 118px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">De 22/8 a 4/9.</p>
+			</td>
+		</tr>
+		<tr style="">
+			<td style="width: 52px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">6, 7 e 8</p>
+			</td>
+			<td style="width: 39px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">200</p>
+			</td>
+			<td style="width: 796px;">
+			<p class="Tabela_Texto_Alinhado_Esquerda">Inclus&atilde;o e amplia&ccedil;&atilde;o de categoria de programa&ccedil;&atilde;o n&atilde;o contemplada na LOA inicialmente.</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<p class="Tabela_Texto_Centralizado"><strong>*Tipo 184 -&nbsp;</strong>As unidades devem registar o impedimento no Siop at&eacute; 23/05/2023 (Vide&nbsp;OF&Iacute;CIO-CIRCULAR N&ordm; 25/2023/GAB/SPO/SPO-MEC, de 10/03/2023)</p>
+
+<p>&nbsp;</p>
+
+<p class="Paragrafo_Numerado_Nivel1">A seguir, apresentamos os procedimentos a serem observados para realiza&ccedil;&atilde;o das altera&ccedil;&otilde;es or&ccedil;ament&aacute;rias mencionadas no quadro anterior.</p>
+
+<p class="Paragrafo_Numerado_Nivel1">Para as emendas individuais (identificador de Resultado Prim&aacute;rio &ndash; RP 6), os pedidos ser&atilde;o&nbsp;inseridos diretamente por seus autores no Sistema Integrado de Planejamento e Or&ccedil;amento &ndash; Siop. J&aacute; os pedidos de emendas de bancada estadual (identificador de Resultado Prim&aacute;rio &ndash; RP 7) e de comiss&atilde;o permanente (identificador de Resultado Prim&aacute;rio &ndash; RP 8) ser&atilde;o inseridos no Siop pelas Unidades Or&ccedil;ament&aacute;rias &ndash; UOs&nbsp;a partir da recep&ccedil;&atilde;o de of&iacute;cio enviado&nbsp;<u>pelo(a) coordenador(a) da bancada autora ou presidente da comiss&atilde;o</u>,&nbsp;conforme modelo&nbsp;anexo &agrave; Portaria Interministerial MPO/MGI/SRI-PR n&ordm; 1/2023 (SEI<span style="color:#FF0000;">&nbsp;</span>n&ordm;&nbsp;<span contenteditable="false" style="text-indent:0;"><a class="ancoraSei" id="lnkSei4520781" style="text-indent:0;">3887595</a></span>).</p>
+
+<p class="Paragrafo_Numerado_Nivel1">Cabe esclarecer que, para as emendas individuais, ap&oacute;s os pedidos serem inseridos&nbsp;pelos parlamentares,&nbsp;estar&atilde;o dispon&iacute;veis no Siop&nbsp;no momento &ldquo;Unidade Or&ccedil;ament&aacute;ria &ndash; UO&rdquo;, no m&oacute;dulo&nbsp;<em>Altera&ccedil;&otilde;es Or&ccedil;ament&aacute;rias</em>, cadastrados em um dos seguintes tipos de cr&eacute;dito: 183 ou 186. Dessa forma, as UOs dever&atilde;o avaliar os pedidos e preencher os campos da aba&nbsp;<em>Justificativas</em>, para posterior envio ao &oacute;rg&atilde;o setorial&nbsp;nos prazos especificados acima.</p>
+
+<p class="Paragrafo_Numerado_Nivel1">Tendo em vista&nbsp;a altera&ccedil;&atilde;o or&ccedil;ament&aacute;ria ser formalizada pelos autores diretamente no Siop, n&atilde;o h&aacute; necessidade de of&iacute;cio dos parlamentares com tal solicita&ccedil;&atilde;o, tampouco&nbsp;de inclus&atilde;o do&nbsp;documento, caso haja, dentro do&nbsp;pedido de altera&ccedil;&atilde;o or&ccedil;ament&aacute;ria.</p>
+
+<p class="Paragrafo_Numerado_Nivel1">Quanto &agrave;s emendas de bancadas estaduais (tipos 185&nbsp;e 187)&nbsp;e &agrave;s de comiss&otilde;es permanentes (tipos 188&nbsp;e 189), os of&iacute;cios recepcionados por este Minist&eacute;rio da Educa&ccedil;&atilde;o &ndash; MEC&nbsp;ser&atilde;o remetidos &agrave;s UOs&nbsp;benefici&aacute;rias para inser&ccedil;&atilde;o do pedido correspondente no m&oacute;dulo&nbsp;<em>Altera&ccedil;&otilde;es Or&ccedil;ament&aacute;rias</em>&nbsp;do Siop. As UOs ter&atilde;o os seguintes prazos para envio dos pedidos ao &oacute;rg&atilde;o setorial&nbsp;nos prazos especificados acima.</p>
+
+<p class="Paragrafo_Numerado_Nivel1">Para as altera&ccedil;&otilde;es or&ccedil;ament&aacute;rias que n&atilde;o possuam autoriza&ccedil;&atilde;o no art. 4&ordm;&nbsp;da Lei n&ordm; 14.535, de 17&nbsp;de janeiro de 2023, Lei Or&ccedil;ament&aacute;ria Anual - LOA 2023, e os cr&eacute;ditos especiais, que&nbsp;<strong>dever&atilde;o seguir por meio de Projeto de Lei,&nbsp;</strong>cabe atentar &agrave;&nbsp;previs&atilde;o de per&iacute;odo &uacute;nico para encaminhamento, que se dar&aacute; em&nbsp;<strong>22 de agosto a 4 de setembro de 2023</strong>.</p>
+
+<p class="Paragrafo_Numerado_Nivel1">De acordo com o inciso II do &sect;7&ordm; do art. 4&ordm;&nbsp;da LOA 2023,&nbsp;as programa&ccedil;&otilde;es de RP 6 e 8 podem ser alteradas desde que&nbsp;cumulativamente:</p>
+
+<p class="Citacao">Art. 4&ordm;&nbsp;&nbsp;&nbsp;&nbsp;<br />
+(...)<br />
+&sect; 7&ordm;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+
+<p class="Citacao">II &ndash; (...)</p>
+
+<p class="Citacao">a) haja solicita&ccedil;&atilde;o ou concord&acirc;ncia do autor da emenda;</p>
+
+<p class="Citacao">b) os recursos sejam destinados &agrave; suplementa&ccedil;&atilde;o de dota&ccedil;&otilde;es correspondentes a outras emendas do autor ou programa&ccedil;&otilde;es constantes desta Lei, sem a exig&ecirc;ncia de que haja anula&ccedil;&atilde;o integral da emenda do autor;</p>
+
+<p class="Citacao">c) n&atilde;o ocorra redu&ccedil;&atilde;o do montante das dota&ccedil;&otilde;es destinadas nesta Lei e em seus cr&eacute;ditos adicionais, por autor, a a&ccedil;&otilde;es e servi&ccedil;os p&uacute;blicos de sa&uacute;de.</p>
+
+<p class="Citacao">&nbsp;</p>
+
+<p class="Paragrafo_Numerado_Nivel1">De acordo com o inciso I do &sect;7&ordm; do art. 4&ordm;&nbsp;da LOA 2023,&nbsp;as programa&ccedil;&otilde;es de RP 7 podem ser alteradas desde que&nbsp;cumulativamente:</p>
+
+<p class="Citacao">Art. 4&ordm;&nbsp;(...): &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;<br />
+(...)<br />
+&sect; 7&ordm;&nbsp;&nbsp;&nbsp;<br />
+I &ndash; (...)<br />
+a) haja impedimento t&eacute;cnico ou legal que impossibilite a execu&ccedil;&atilde;o da despesa, em conformidade com o disposto no&nbsp;&sect; 2&ordm; do art. 72 da Lei n&ordm; 14.436, de 2022&nbsp;- Lei de Diretrizes Or&ccedil;ament&aacute;rias para 2023, atestado pelo &oacute;rg&atilde;o setorial do Sistema de Planejamento e de Or&ccedil;amento Federal;</p>
+
+<p class="Citacao">b) haja solicita&ccedil;&atilde;o ou concord&acirc;ncia do autor da emenda;</p>
+
+<p class="Citacao">c) os recursos sejam destinados &agrave; suplementa&ccedil;&atilde;o de dota&ccedil;&otilde;es correspondentes a:</p>
+
+<p class="Citacao">1. outras emendas do autor; ou</p>
+
+<p class="Citacao">2. programa&ccedil;&otilde;es constantes desta Lei, hip&oacute;tese em que os recursos de cada emenda do autor integralmente anulada dever&atilde;o suplementar &uacute;nico subt&iacute;tulo; e</p>
+
+<p class="Citacao">d) n&atilde;o ocorra redu&ccedil;&atilde;o do montante das dota&ccedil;&otilde;es destinadas nesta Lei e em seus cr&eacute;ditos adicionais, por autor, a a&ccedil;&otilde;es e servi&ccedil;os p&uacute;blicos de sa&uacute;de;</p>
+
+<p class="Paragrafo_Numerado_Nivel1">Acerca do preenchimento dos campos da aba&nbsp;<em>Justificativa</em>&nbsp;dentro do&nbsp;pedido, a UO dever&aacute; informar no campo tr&ecirc;s (a conformidade legal da altera&ccedil;&atilde;o) a hip&oacute;tese de impedimento de ordem t&eacute;cnica que ocasionou a necessidade de altera&ccedil;&atilde;o da emenda, conforme&nbsp;previsto&nbsp;no art. 4&ordm;, na Portaria Interministerial MPO/MGI/SRI-PR n&ordm; 1/2023:</p>
+
+<p class="Citacao">DOS IMPEDIMENTOS DE ORDEM T&Eacute;CNICA</p>
+
+<p class="Citacao">Art. 4&ordm; (...):</p>
+
+<p class="Citacao">I - incompatibilidade do objeto proposto com o programa do &oacute;rg&atilde;o ou entidade executora;</p>
+
+<p class="Citacao">II - aus&ecirc;ncia de pertin&ecirc;ncia tem&aacute;tica entre o objeto proposto e a finalidade institucional da entidade benefici&aacute;ria;</p>
+
+<p class="Citacao">III - n&atilde;o apresenta&ccedil;&atilde;o de proposta ou plano de trabalho ou apresenta&ccedil;&atilde;o fora dos prazos previstos;</p>
+
+<p class="Citacao">IV - n&atilde;o realiza&ccedil;&atilde;o de complementa&ccedil;&atilde;o ou ajustes solicitados em proposta ou plano de trabalho, bem como realiza&ccedil;&atilde;o de complementa&ccedil;&atilde;o ou ajustes fora dos prazos previstos;</p>
+
+<p class="Citacao">V - desist&ecirc;ncia da proposta pelo proponente;</p>
+
+<p class="Citacao">VI - reprova&ccedil;&atilde;o da proposta ou plano de trabalho;</p>
+
+<p class="Citacao">VII - valor priorizado insuficiente para a execu&ccedil;&atilde;o or&ccedil;ament&aacute;ria da proposta ou plano de trabalho;</p>
+
+<p class="Citacao">VIII - n&atilde;o indica&ccedil;&atilde;o de institui&ccedil;&atilde;o financeira para recebimento e movimenta&ccedil;&atilde;o de recursos de transfer&ecirc;ncias especiais pelo ente federado benefici&aacute;rio na Transferegov.br; IX - omiss&atilde;o ou erro na indica&ccedil;&atilde;o de benefici&aacute;rio pelo autor da emenda, na forma do art. 79 da LDO-2023;</p>
+
+<p class="Citacao">X - incompatibilidade do objeto da despesa com finalidade ou atributos da a&ccedil;&atilde;o or&ccedil;ament&aacute;ria e respectivo subt&iacute;tulo, bem como dos demais classificadores da despesa; XI - atendimento do objeto da programa&ccedil;&atilde;o or&ccedil;ament&aacute;ria com recursos inferiores ao valor da dota&ccedil;&atilde;o aprovada para o exerc&iacute;cio financeiro, cujo impedimento incidir&aacute; sobre os saldos remanescentes;</p>
+
+<p class="Citacao">XII - impedimentos cujo prazo para supera&ccedil;&atilde;o inviabilize o empenho no exerc&iacute;cio financeiro;</p>
+
+<p class="Citacao">XIII - impossibilidade de atendimento do objeto da programa&ccedil;&atilde;o or&ccedil;ament&aacute;ria aprovada, ou de uma etapa &uacute;til do projeto, em decorr&ecirc;ncia de insufici&ecirc;ncia de dota&ccedil;&atilde;o or&ccedil;ament&aacute;ria dispon&iacute;vel;</p>
+
+<p class="Citacao">XIV - aus&ecirc;ncia de projeto de engenharia aprovado pelo &oacute;rg&atilde;o setorial respons&aacute;vel pela programa&ccedil;&atilde;o, nos casos em que for necess&aacute;rio;</p>
+
+<p class="Citacao">XV - aus&ecirc;ncia de licen&ccedil;a ambiental pr&eacute;via, nos casos em que for necess&aacute;ria;</p>
+
+<p class="Citacao">XVI - n&atilde;o comprova&ccedil;&atilde;o, por parte de Estados, Distrito Federal ou Munic&iacute;pios que fiquem a cargo do empreendimento ap&oacute;s sua conclus&atilde;o, da capacidade de aportar recursos para sua opera&ccedil;&atilde;o e manuten&ccedil;&atilde;o;</p>
+
+<p class="Citacao">XVII - n&atilde;o comprova&ccedil;&atilde;o de que os recursos or&ccedil;ament&aacute;rios e financeiros s&atilde;o suficientes para conclus&atilde;o do empreendimento ou de etapa &uacute;til com funcionalidade que permita o imediato usufruto dos benef&iacute;cios pela sociedade;</p>
+
+<p class="Citacao">XVIII - n&atilde;o observ&acirc;ncia da legisla&ccedil;&atilde;o aplic&aacute;vel ou incompatibilidade das despesas com a pol&iacute;tica p&uacute;blica setorial e crit&eacute;rios t&eacute;cnicos que a consubstanciam;</p>
+
+<p class="Citacao">XIX - incompatibilidade, devidamente justificada, com o disposto no art. 37 da Constitui&ccedil;&atilde;o;</p>
+
+<p class="Citacao">XX - incompatibilidade com a pol&iacute;tica p&uacute;blica aprovada no &acirc;mbito do &oacute;rg&atilde;o setorial respons&aacute;vel pela programa&ccedil;&atilde;o;</p>
+
+<p class="Citacao">XXI - aloca&ccedil;&atilde;o de recursos em programa&ccedil;&atilde;o de natureza n&atilde;o discricion&aacute;ria, na forma do art. 76 da LDO-2023;</p>
+
+<p class="Citacao">XXII - Aus&ecirc;ncia de informa&ccedil;&atilde;o sobre a programa&ccedil;&atilde;o final&iacute;stica na Plataforma Transferegov.br, no momento do aceite a ser realizado pelo ente federado que receber recursos de emenda individual na modalidade transfer&ecirc;ncia especial, nos termos do &sect;3&ordm; do art. 6&ordm; desta Portaria; e</p>
+
+<p class="Citacao">XXIII - outras raz&otilde;es de ordem t&eacute;cnica devidamente justificadas.</p>
+
+<p>&nbsp;</p>
+
+<p class="Paragrafo_Numerado_Nivel1">Conforme&nbsp;art. 79 da Lei n&ordm; 14.436, de 9 de agosto de, Lei de Diretrizes Or&ccedil;ament&aacute;rias &ndash; LDO 2023, a execu&ccedil;&atilde;o das programa&ccedil;&otilde;es das emendas dever&aacute; observar as indica&ccedil;&otilde;es de benefici&aacute;rios e a ordem de prioridades feitas pelos respectivos autores.</p>
+
+<p class="Paragrafo_Numerado_Nivel1">Quanto &agrave; declara&ccedil;&atilde;o de impedimento de ordem t&eacute;cnica, cabe citar a Portaria SE/MEC n&ordm; 19/2023 (SEI n&ordm;<span style="color:#FF0000;"> </span><span contenteditable="false" style="text-indent:0;"><a class="ancoraSei" id="lnkSei4520798" style="text-indent:0;">3887609</a></span>), que delegou &agrave;s unidades or&ccedil;ament&aacute;rias vinculadas ao MEC a atribui&ccedil;&atilde;o de declarar a exist&ecirc;ncia de impedimento de ordem t&eacute;cnica &agrave; execu&ccedil;&atilde;o de despesas provenientes de emendas parlamentares.</p>
+
+<p class="Paragrafo_Numerado_Nivel1">Cabe elucidar, ainda, que <strong>n&atilde;o &eacute; necess&aacute;ria a indica&ccedil;&atilde;o de impedimento de ordem t&eacute;cnica para altera&ccedil;&atilde;o de Grupo de Natureza de Despesa &ndash; GND</strong> (tipos 186, 187 e 189), conforme prescrito no &sect;4&ordm; do art. 80 da&nbsp;LDO 2023.</p>
+
+<p class="Paragrafo_Numerado_Nivel1">Para facilitar o preenchimento dos campos da justificativa&nbsp;do&nbsp;pedido, encaminho orienta&ccedil;&otilde;es anexas a este expediente quanto &agrave;s emendas RP 6 (SEI n&ordm;&nbsp;<span contenteditable="false" style="text-indent:0;"><a class="ancoraSei" id="lnkSei4522816" style="text-indent:0;">3889436</a></span>), RP 7 e&nbsp;8 (SEI n&ordm;&nbsp;<span contenteditable="false" style="text-indent:0;"><a class="ancoraSei" id="lnkSei4522817" style="text-indent:0;">3889437</a></span>), devendo a unidade atentar-se &agrave; diferen&ccedil;a de&nbsp;preenchimento entre altera&ccedil;&atilde;o de GND e demais altera&ccedil;&otilde;es.</p>
+
+<p class="Paragrafo_Numerado_Nivel1">Em rela&ccedil;&atilde;o&nbsp;&agrave;s altera&ccedil;&otilde;es de RP 6 que n&atilde;o envolvam impedimento de ordem t&eacute;cnica&nbsp;e para todas as altera&ccedil;&otilde;es&nbsp;de emendas de bancada estaduais (RP 7) e<span style="color:#FF0000;"> </span>de comiss&atilde;o (RP 8),&nbsp;<strong>as dota&ccedil;&otilde;es que forem oferecidas para cancelamento dever&atilde;o estar bloqueadas</strong>&nbsp;para remanejamento no Sistema Integrado de Administra&ccedil;&atilde;o Financeira &ndash; Siafi, na conta Cr&eacute;dito Bloqueado para Remanejamento - &quot;62.212.01.01&quot;, quando o pedido for enviado para o momento &ldquo;&Oacute;rg&atilde;o Setorial&rdquo;. Ressalta-se que esse procedimento&nbsp;<strong><u>n&atilde;o</u> se aplica &agrave;s&nbsp;emendas&nbsp;de RP 6 com impedimento de ordem t&eacute;cnica, pois o cr&eacute;dito j&aacute; estar&aacute; bloqueado, bem como&nbsp;para os cancelamentos de RP 7 e 8 que visem a suplementa&ccedil;&atilde;o em programa&ccedil;&otilde;es de outros &oacute;rg&atilde;o setoriais, para essa situa&ccedil;&atilde;o caber&aacute; o cadastro de pedido Siop adicional do Tipo 950 -&nbsp;Bloqueio/Desbloqueio SOF - 62.212.0105, conforme elucida o art. 30 da Portaria SOF/MPO&nbsp;n&ordm;&nbsp;14/2023&#8203;.</strong></p>
+
+<p class="Texto_Justificado_Maiusculas" style="margin-left: 120px;">&nbsp;</p>
+
+<p class="Texto_Justificado_Maiusculas" style="margin-left: 120px;"><strong>INFORMA&Ccedil;&Otilde;ES DE EXTREMA IMPORT&Acirc;NCIA:</strong></p>
+
+<p class="Item_Alinea_Letra">A unidade deve indicar no campo de justificativa o n&uacute;mero da emenda, nome do autor e informar a circunst&acirc;ncia que provocou a necessidade de altera&ccedil;&atilde;o or&ccedil;ament&aacute;ria.</p>
+
+<p class="Item_Alinea_Letra">Durante o prazo de an&aacute;lise e consolida&ccedil;&atilde;o, os pedidos no Siop&nbsp;devem ser obrigatoriamente enviados ao &Oacute;rg&atilde;o Setorial.</p>
+
+<p class="Item_Alinea_Letra"><strong><u>Aqueles pedidos que n&atilde;o forem enviados ao &Oacute;rg&atilde;o Setorial e estiverem no momento &ldquo;Unidade Or&ccedil;ament&aacute;ria&rdquo; n&atilde;o ser&atilde;o considerados</u></strong>.</p>
+
+<p class="Texto_Justificado_Maiusculas">&nbsp;</p>
+
+<p class="Paragrafo_Numerado_Nivel1">Durante o per&iacute;odo de an&aacute;lise da SPO/SE/MEC, o pedido poder&aacute; ser devolvido &agrave; unidade para ajustes,&nbsp;portanto, as UOs dever&atilde;o ficar atentas &agrave; situa&ccedil;&atilde;o dos pedidos no Siop. Ap&oacute;s a retifica&ccedil;&atilde;o,&nbsp;o pedido dever&aacute; ser reenviado para o momento &ldquo;&Oacute;rg&atilde;o Setorial&rdquo;.</p>
+
+<p class="Paragrafo_Numerado_Nivel1">Destacamos a necessidade de observar o art. 8&ordm; da LDO 2023 (Lei n&ordm; 14.436, de 9 de agosto de 2022), segundo o qual as emendas dever&atilde;o ser consignadas diretamente &agrave; UO &agrave; qual pertencerem as a&ccedil;&otilde;es correspondentes, vedando-se, em regra, a consigna&ccedil;&atilde;o de cr&eacute;dito a t&iacute;tulo de transfer&ecirc;ncia a outras UOs.</p>
+
+<p class="Paragrafo_Numerado_Nivel1">Salientamos, tamb&eacute;m, que, no caso das emendas de RP 7 e de RP 8, o coordenador de bancada ou presidente&nbsp;da comiss&atilde;o dever&aacute; encaminhar a&nbsp;solicita&ccedil;&atilde;o de altera&ccedil;&atilde;o or&ccedil;ament&aacute;ria por of&iacute;cio ao MEC por interm&eacute;dio da Secretaria de Rela&ccedil;&otilde;es Institucionais da Presid&ecirc;ncia da Rep&uacute;blica - SRI-PR.</p>
+
+<p class="Paragrafo_Numerado_Nivel1">Cabe a cada UO a confer&ecirc;ncia e o acompanhamento do pedido at&eacute; o momento da efetiva&ccedil;&atilde;o do cr&eacute;dito, a fim de se evitar incorre&ccedil;&otilde;es e pend&ecirc;ncias durante o tr&acirc;mite.</p>
+
+<p class="Paragrafo_Numerado_Nivel1">Para solicitar o acesso de novos usu&aacute;rios ao Siop, dever&aacute; ser preenchido formul&aacute;rio de cadastro de usu&aacute;rio, dispon&iacute;vel para&nbsp;<em>download</em>&nbsp;na p&aacute;gina&nbsp;<a href="https://www.siop.planejamento.gov.br/" target="_blank">https://www.siop.planejamento.gov.br/</a>, e encaminhado para a Coordena&ccedil;&atilde;o-Geral de Or&ccedil;amento &ndash; CGO/SPO/SE/MEC via e-mail:&nbsp;<a href="https://sei.mec.gov.br/sei/spo.orcamento@mec.gov.br" target="_blank">spo.orcamento@mec.gov.br</a>.</p>
+
+<p class="Paragrafo_Numerado_Nivel1">Recomenda-se a leitura integral das informa&ccedil;&otilde;es dispon&iacute;veis no endere&ccedil;o&nbsp;<a href="https://www1.siop.planejamento.gov.br/siopdoc/doku.php/impositivo:alteracoes_emendas_individuais" target="_blank">https://www1.siop.planejamento.gov.br/siopdoc/doku.php/impositivo:alteracoes_emendas_individuais</a>.</p>
+
+<p class="Paragrafo_Numerado_Nivel1">Outros esclarecimentos sobre o preenchimento dos pedidos poder&atilde;o ser obtidos no endere&ccedil;o&nbsp;<a href="https://www1.siop.planejamento.gov.br/siopdoc/doku.php/alteracoes_orcamentarias:pagina_inicial" target="_blank">https://www1.siop.planejamento.gov.br/siopdoc/doku.php/alteracoes_orcamentarias:pagina_inicial</a>, e com&nbsp;a Coordena&ccedil;&atilde;o de Programa&ccedil;&atilde;o Or&ccedil;ament&aacute;ria - CPRO/CGO/SPO, preferencialmente pelo e-mail&nbsp;<a href="https://sei.mec.gov.br/sei/spo.emendas@mec.gov.br" target="_blank">spo.emendas@mec.gov.br</a>, ou nos ramais (61) 2022-8842, 8841 e 8860.</p>
+
+<p class="Paragrafo_Numerado_Nivel1">Por fim, solicito ampla divulga&ccedil;&atilde;o deste expediente no &acirc;mbito de suas institui&ccedil;&otilde;es, sobretudo para as equipes respons&aacute;veis pela gest&atilde;o or&ccedil;ament&aacute;ria.</p>
+
+<p>&nbsp;</p>
+
+<p class="Texto_Justificado_Recuo_1&ordf;Linha_Par&aacute;grafo">&nbsp;Atenciosamente,</p>
+
+<p>&nbsp;</p>
+
+<p class="Texto_Centralizado_Espa&ccedil;amento_Simples"><strong>ADALTON ROCHA DE MATOS</strong></p>
+
+<p class="Texto_Centralizado">Subsecret&aacute;rio&nbsp;de Planejamento e Or&ccedil;amento</p>
+
+<p class="Texto_Centralizado_Maiusculas">&nbsp;</p>
+
+<table align="left" border="0" cellpadding="1" cellspacing="1" style="width: 95%;">
+	<tbody>
+		<tr>
+			<td align="left" style="width: 90px;" valign="top">
+			<p class="Tabela_Texto_Alinhado_Esquerda">Anexo:</p>
+			</td>
+			<td align="left" valign="top">
+			<p class="Tabela_Texto_Alinhado_Esquerda">I -&nbsp;Portaria Interministerial MPO/MGI/SRI-PR n&ordm; 1, de 3&nbsp;de mar&ccedil;o&nbsp;de 2023 (SEI n&ordm;&nbsp;<span contenteditable="false" style="text-indent:0;"><a class="ancoraSei" id="lnkSei4520714" style="text-indent:0;">3887532</a></span>);</p>
+
+			<p class="Tabela_Texto_Alinhado_Esquerda">II - Portaria SOF/MPO&nbsp;n&ordm;&nbsp;14, de 16&nbsp;de fevereiro de 2023&nbsp;(SEI n&ordm; <span contenteditable="false" style="text-indent:0;"><a class="ancoraSei" id="lnkSei4527388" style="text-indent:0;">3893521</a></span>);</p>
+
+			<p class="Tabela_Texto_Alinhado_Esquerda">III -&nbsp;Modelo de of&iacute;cio de remanejamento (SEI n&ordm;&nbsp;<span contenteditable="false" style="text-indent:0;"><a class="ancoraSei" id="lnkSei4520781" style="text-indent:0;">3887595</a></span>);</p>
+
+			<p class="Tabela_Texto_Alinhado_Esquerda">IV -&nbsp;Portaria SE/MEC n&ordm; 19/2023 (SEI<span>&nbsp;n&ordm;&nbsp;</span><span contenteditable="false" style="text-indent:0;"><a class="ancoraSei" id="lnkSei4520798" style="text-indent:0;">3887609</a></span>);</p>
+
+			<p class="Tabela_Texto_Alinhado_Esquerda">V - Orienta&ccedil;&otilde;es de justificativa para pedidos de&nbsp;altera&ccedil;&atilde;o de RP 6 (SEI n&ordm;&nbsp;<span contenteditable="false" style="text-indent:0;"><a class="ancoraSei" id="lnkSei4522816" style="text-indent:0;">3889436</a></span>);</p>
+
+			<p class="Tabela_Texto_Alinhado_Esquerda">VI - Orienta&ccedil;&otilde;es de justificativa para pedidos de&nbsp;altera&ccedil;&atilde;o de RP 7 e 8&nbsp;(SEI n&ordm;&nbsp;<span contenteditable="false" style="text-indent:0;"><a class="ancoraSei" id="lnkSei4522817" style="text-indent:0;">3889437</a></span>).</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<p>&nbsp;&nbsp;</p>
+
+<p>&nbsp;</p>
+
+<div style="counter-reset: paragrafo-n1 letra_minuscula;"></div>
+<hr style="margin: 0 0 4px 0;" />  <table>    <tr>      <td>  <img alt="logotipo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFkAAAA8CAMAAAA67OZ0AAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAADTtpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+Cjx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDQuMi4yLWMwNjMgNTMuMzUyNjI0LCAyMDA4LzA3LzMwLTE4OjEyOjE4ICAgICAgICAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6eG1wUmlnaHRzPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvcmlnaHRzLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOklwdGM0eG1wQ29yZT0iaHR0cDovL2lwdGMub3JnL3N0ZC9JcHRjNHhtcENvcmUvMS4wL3htbG5zLyIKICAgeG1wUmlnaHRzOldlYlN0YXRlbWVudD0iIgogICBwaG90b3Nob3A6QXV0aG9yc1Bvc2l0aW9uPSIiPgogICA8ZGM6cmlnaHRzPgogICAgPHJkZjpBbHQ+CiAgICAgPHJkZjpsaSB4bWw6bGFuZz0ieC1kZWZhdWx0Ii8+CiAgICA8L3JkZjpBbHQ+CiAgIDwvZGM6cmlnaHRzPgogICA8ZGM6Y3JlYXRvcj4KICAgIDxyZGY6U2VxPgogICAgIDxyZGY6bGk+QWxiZXJ0byBCaWdhdHRpPC9yZGY6bGk+CiAgICA8L3JkZjpTZXE+CiAgIDwvZGM6Y3JlYXRvcj4KICAgPGRjOnRpdGxlPgogICAgPHJkZjpBbHQ+CiAgICAgPHJkZjpsaSB4bWw6bGFuZz0ieC1kZWZhdWx0Ii8+CiAgICA8L3JkZjpBbHQ+CiAgIDwvZGM6dGl0bGU+CiAgIDx4bXBSaWdodHM6VXNhZ2VUZXJtcz4KICAgIDxyZGY6QWx0PgogICAgIDxyZGY6bGkgeG1sOmxhbmc9IngtZGVmYXVsdCIvPgogICAgPC9yZGY6QWx0PgogICA8L3htcFJpZ2h0czpVc2FnZVRlcm1zPgogICA8SXB0YzR4bXBDb3JlOkNyZWF0b3JDb250YWN0SW5mbwogICAgSXB0YzR4bXBDb3JlOkNpQWRyRXh0YWRyPSIiCiAgICBJcHRjNHhtcENvcmU6Q2lBZHJDaXR5PSIiCiAgICBJcHRjNHhtcENvcmU6Q2lBZHJSZWdpb249IiIKICAgIElwdGM0eG1wQ29yZTpDaUFkclBjb2RlPSIiCiAgICBJcHRjNHhtcENvcmU6Q2lBZHJDdHJ5PSIiCiAgICBJcHRjNHhtcENvcmU6Q2lUZWxXb3JrPSIiCiAgICBJcHRjNHhtcENvcmU6Q2lFbWFpbFdvcms9IiIKICAgIElwdGM0eG1wQ29yZTpDaVVybFdvcms9IiIvPgogIDwvcmRmOkRlc2NyaXB0aW9uPgogPC9yZGY6UkRGPgo8L3g6eG1wbWV0YT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgIAo8P3hwYWNrZXQgZW5kPSJ3Ij8+RO84nQAAAwBQTFRFamts+fn5mp6hc3Nz9fX1U1NTS0tKnaGk6unqzM3P7e3u8fHxuLm7/Pz8lZmc2dnZxcXGWlpavr29wsLCp6eniYmKhYaGZWZmkpaZ0dHS5eXlkZGSrq2utbW2XV1d4uHhfX1+sbGy1dXW3d3dqampgYGCjY2OyMnKYWJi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" />      </td>      <td>  <p style="margin:0;text-align: left; font-size:11pt;font-family: Calibri;">  Documento assinado eletronicamente por <b>Adalton Rocha de Matos</b>, <b>Subsecret&aacute;rio(a)</b>, em 17/03/2023, &agrave;s 19:45, conforme hor&aacute;rio oficial de Bras&iacute;lia, com fundamento da Portaria n&ordm; 1.042/2015 do Minist&eacute;rio da Educa&ccedil;&atilde;o.</p>      </td>    </tr>  </table><hr style="margin: 0 0 4px 0;" />  <table>    <tr>      <td>       <img align="center" alt="QRCode Assinatura" title="QRCode Assinatura" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFYAAABWAQMAAABvmPO0AAAABlBMVEX///8AAABVwtN+AAAACXBIWXMAAA7EAAAOxAGVKw4bAAABTUlEQVQ4jXXSsYoEMQgG4ICt4KsItoKvHrAN+CpCWiGX3St23OOsvmGYifl1jH/KzuDl4ftkM4Nm4AkY3CzbduJY274NayGA/zGrbCn48v1nDcvw0W1Hfuvdz8djqKCmznfXH6sH7UUsezZTLRbZapObgW4fyRZnNssM4FwAMprpvnQhPJjNOvdKcXp39jA7+CsAhWzWKRG6Kng231gZaWBht2oepRSKbAZ34Hsl2N04D8wSqjGbBVaaY5JlM6mcqlC7GTwNcMoFKGQ2S62Suh96twbULTs4mi1NRzAXzOYBGCD3/JvJ04LCKRWyulnOcoBE7EZm8HKL6GZPpNQbVzcMmnHvuV/HPsxbYq6Tr4en7xYcFJWUbjtMfEcid3ZPM1DdqHa+d/vjO/49HdFyftl2qOLWb5NYONzFbGYQjYWn3md9bMdyGaOu7n/qB3Xpm1KQLiQiAAAAAElFTkSuQmCC" />      </td>      <td>       <p style="margin:0;text-align: left; font-size:11pt;font-family: Calibri;">A autenticidade deste documento pode ser conferida no site http://sei.mec.gov.br/sei/controlador_externo.php?acao=documento_conferir&id_orgao_acesso_externo=0, informando o c&oacute;digo verificador <b>3896101</b> e o c&oacute;digo CRC <b>26CEF823</b>.</p>      </td>    </tr>  </table>  <hr style="margin:1px;" />  <br /><hr style="border:none; padding:0; margin:5px 2px 0 2px; border-top:medium double #333" />
+<table border="0" cellpadding="2" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td align="left" style="font-family:Calibri;font-size:9pt;border:0;" width="80%"><strong>Refer&ecirc;ncia:</strong> Caso responda a este Of&iacute;cio, indicar expressamente o Processo n&ordm; 23000.005401/2023-56</td>
+			<td align="right" style="font-family:Calibri;font-size:9pt;border:0;" width="20%">SEI n&ordm; 3896101</td>
+		</tr>
+	</tbody>
+</table>
+</body>
+</html>
